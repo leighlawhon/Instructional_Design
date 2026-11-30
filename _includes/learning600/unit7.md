@@ -1,42 +1,34 @@
-## Project-based learning: Designing a better first simulator session
+
+## Project-based learning: Plan and rehearse a simulator familiarization mission
 
 ### Learning Objective
 
-Given sample trainee feedback and a fixed session length, learners will design, pilot, and revise a briefing and debrief that help a first-time simulator trainee explain the session goal and identify one specific skill to practice next.
-
+Given a combat training simulator and a fixed session length, pilot learners will plan and fly a familiarization sortie, use the simulator’s setup and replay tools, and revise their mission plan based on evidence from the rehearsal.
 
 ### Learning Scenario
 
-My informal, on-the-job learning about aviation simulation inspired this hypothetical project. I often learn by asking colleagues questions and observing their work. In this project, adult learners would take on the role of training designers and investigate a question: *How can we help first-time simulator trainees understand what to focus on and leave knowing what to practice next?*
+My informal, on-the-job learning about aviation simulation inspired this hypothetical project. Pilot learners are preparing for their first session in a combat training simulator. Their driving question is *How can we plan a short mission that helps another pilot learn to use this simulator?*
 
-Over two weeks, teams would review sample trainee feedback, choose one point of confusion to address, and draft a short briefing and debrief. They would rehearse with classmates playing first-time trainees, revise their approach, and share the result with a simulator instructor. The project gives learners a workplace problem to investigate and a product to develop for someone who could use it (Lawless, n.d.; PBLWorks, 2010, n.d.). If teams worked remotely, they could use a shared project board to track drafts, pilot observations, and revisions (Arundel, 2021).
+Pairs would create a mission plan for a familiarization sortie using an instructor-provided route. They would decide what a first-time user needs to learn, such as loading the scenario, identifying the starting conditions, or finding a specific moment in the replay. One pilot would fly while the other records where the plan is clear and where the pilot needs help. They would then switch roles and test a revised version. The project gives pilots an authentic question to investigate and a product to develop, test, and share (PBLWorks, n.d.).
 
-### Formative assessment
+### Formative Assessment
 
-During the first rehearsal, the course instructor would ask the peer playing the trainee to explain the session goal in their own words before the exercise and name one specific thing to practice after the debrief. The team would compare those responses with what it intended to communicate. If the trainee said only “I need more practice,” for example, the team could revise its debrief prompt to help the trainee identify what to practice and why. The team would try the revised version with a different peer.
+Before the first flight, another pair would use the draft plan to load the scenario and explain how they would find a particular event in the replay. The instructor would observe where the pair needed a hint and give feedback before the rehearsal. For example, if the pair loaded the wrong starting conditions, the authors could add a checkpoint that tells the pilot what to verify before starting the session.
 
-## Authentic Assessment
+### Authentic assessment
 
-Each team would demonstrate its revised briefing and debrief and hand off a one-page facilitator guide to a simulator instructor. The instructor would assess whether a colleague could use the guide within the allotted time, whether it communicates a clear session goal, and whether the debrief helps a novice identify a specific next step. Teams would use evidence from their rehearsals to explain one revision. Learners choose the barrier to address, the design, and how to respond to feedback. The handoff mirrors a workplace task in which a training designer has to explain why a change is worth adopting and give an instructor enough information to use it.
+The pilots would brief their revised plan to a simulator instructor and hand it off to another pilot for a trial run. The instructor would assess whether the pilot can set up the session, follow the brief, and retrieve a relevant moment for the debrief using the plan. The authors would use one observation or replay example to explain a change they made. The assessment is student-centered because the pilots choose what to teach through the mission, decide how to organize the brief, and revise it based on another pilot’s experience. Planning, briefing, rehearsing, and debriefing are tasks pilots perform in simulator training, and the finished plan could be used to orient another pilot.
 
-## Learning theory connection
+### Learning Theory Connection
 
-Social constructivism best explains how learning happens in this project. A team might assume that a clear briefing requires more detail, then hear a peer recall several details without being able to explain what the session is for. By comparing what the peer heard with what the team meant, learners develop and test a new understanding of what makes a briefing clear (Vygotsky, 1978). Andragogy also informs the design. Adult learners draw on their own experiences of being new to a task and decide how to address a problem they could encounter at work (Knowles et al., 2005). Zhang and Ma (2023) found that project-based learning contributed to thinking skills across the studies they reviewed. In this project, the team’s explanation of a revision gives the assessor a way to examine that reasoning.
+Social constructivism explains how pilots build understanding through shared practice and discussion (Vygotsky, 1978). A pilot might assume an instruction is clear because it makes sense while writing the brief. Watching a peer interpret it differently gives the pair something concrete to discuss and test in the next rehearsal. Andragogy also informs the project. Adult learners can draw on prior flight or simulator experience and use it to solve an immediate problem they will encounter in training (Knowles et al., 2005).
 
-### References
-
-Arundel, K. (2021, June 30). *ISTE 2021: 4 ways to make project-based learning work online*. K-12 Dive. <https://www.k12dive.com/news/4-ways-to-make-project-based-learning-work-online/602592/>
+#### References
 
 Knowles, M. S., Holton, E. F., III, & Swanson, R. A. (2005). *The adult learner: The definitive classic in adult education and human resource development* (6th ed.). Elsevier.
 
-Lawless, C. (n.d.). *What is project-based learning? A guide for corporate trainers*. LearnUpon. <https://www.learnupon.com/blog/what-is-project-based-learning/>
-
 PBLWorks. (n.d.). *What is PBL?* <https://www.pblworks.org/gold-standard/what-is-pbl>
-
-PBLWorks. (2010, December 9). *Project based learning: Explained* [Video]. YouTube. <https://www.youtube.com/watch?v=LMCZvGesRz8>
 
 Vygotsky, L. S. (1978). *Mind in society: The development of higher psychological processes* (M. Cole, V. John-Steiner, S. Scribner, & E. Souberman, Eds.). Harvard University Press.
 
-Zhang, L., & Ma, Y. (2023). A study of the impact of project-based learning on student learning effects: A meta-analysis study. *Frontiers in Psychology, 14*, Article 1202728. <https://doi.org/10.3389/fpsyg.2023.1202728>
-
-**AI-use statement.** I used ChatGPT to brainstorm project ideas, draft the simulator scenario and assessment descriptions, and format the references.
+**AI-use statement.** I used ChatGPT to brainstorm and draft the simulator mission project and its assessment descriptions.
