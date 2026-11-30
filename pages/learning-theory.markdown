@@ -90,7 +90,7 @@ author: Leigh Lawhon
 
 # Unit 7: Assessment and Learning Models
 
-![Assessment and Learning Models.png](../assets/images/Assessment and Learning Models.png.png)
+![Assessment and Learning Models](../assets/images/Assessment and Learning Models.png)
 
 {% capture included_content %}{% include learning600/unit6.md %}{% endcapture %}
 {{ included_content | markdownify }}
