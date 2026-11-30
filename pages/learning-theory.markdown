@@ -92,7 +92,7 @@ author: Leigh Lawhon
 
 ![Assessment and Learning Models](../assets/images/Assessment and Learning Models.png)
 
-{% capture included_content %}{% include learning600/unit6.md %}{% endcapture %}
+{% capture included_content %}{% include learning600/unit7.md %}{% endcapture %}
 {{ included_content | markdownify }}
 
 
