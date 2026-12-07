@@ -101,7 +101,7 @@ author: Leigh Lawhon
 
 # Unit 8: Minicourse Idea & Learning Theory Connection
 
-![Perspective Learning]("\../assets/images/perspective learning.png)
+![Perspective Learning](../assets/images/perspective learning.png)
 
 {% capture included_content %}{% include learning600/unit8.md %}{% endcapture %}
 {{ included_content | markdownify }}
