@@ -90,7 +90,7 @@ author: Leigh Lawhon
 
 # Unit 7: Assessment and Learning Models
 
-![Assessment and Learning Models]("../assets/images/Assessment and Learning Models.png")
+![Assessment and Learning Models](../assets/images/Assessment and Learning Models.png)
 
 {% capture included_content %}{% include learning600/unit7.md %}{% endcapture %}
 {{ included_content | markdownify }}
@@ -101,7 +101,7 @@ author: Leigh Lawhon
 
 # Unit 8: Minicourse Idea & Learning Theory Connection
 
-![Perspective Learning]("../assets/images/perspective learning.png")
+![Perspective Learning]("\../assets/images/perspective learning.png)
 
 {% capture included_content %}{% include learning600/unit8.md %}{% endcapture %}
 {{ included_content | markdownify }}
